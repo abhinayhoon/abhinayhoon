@@ -1,40 +1,44 @@
-![Abhinay // System Online](assets/terminal-hero.svg)
-
 # Abhinay Pratap Singh
 
-I’m a B.Tech Computer Science and Engineering student specializing in AI and Machine Learning. I build Python tools that make unexpected data easier to inspect, and web projects that make technical ideas easier to explore.
+**I build software you can reach for.**
 
-**Current focus** · Data structures, machine learning fundamentals, and small automation tools with tests and clear documentation.
+I study AI and machine learning and build browser experiments at **APS LABS**. My projects turn hand gestures into file transfers and catch bad inputs before model inference.
 
-## Selected work
+[Try BREACH](https://breach.abhinayps.me/) · [Portfolio](https://abhinayps.me/)
 
-### [SignalCheck](https://github.com/abhinayhoon/signalcheck)
-A Python CLI for checking data before model inference. It compares a candidate CSV with a reference CSV to flag schema changes, spikes in missing values, new categories, and shifts in numerical inputs. JSON output makes the results usable in scripts and CI.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/gesture-study-dark.svg">
+  <img src="./assets/gesture-study-light.svg" width="960" height="282" alt="APS LABS interaction study. A hand movement becomes a tracked path that ends at a file on a second device.">
+</picture>
 
-`Python` · `pytest` · `JSON CLI output`
+## Selected projects
 
-### [DisplaceOS](https://github.com/abhinayhoon/DisplaceOS-GheeKhatam)
-A role-based disaster-relief coordination prototype. Camp managers report needs, coordinators allocate stock, and field teams update deliveries. A local action queue lets field users sync queued updates after reconnecting.
+### BREACH / TRANSFER
 
-`TypeScript` · `Next.js` · `PostgreSQL` · `Prisma`
+Pick a file, pair a second device, then send it with a hand gesture. The project combines browser hand tracking with WebRTC data channels, chunked transfer and per-file SHA-256 verification.
 
-### [Python Roadmap](https://github.com/abhinayhoon/PythonRoadmap)
-A self-paced Python curriculum with 30 lessons, searchable examples, and exercises. The static site keeps progress in the browser so beginners can pick up where they left off without creating an account.
+[Source, transport notes and browser tests](https://github.com/abhinayhoon/aps-breach#readme)
 
-`HTML` · `CSS` · `JavaScript` · [Live site](https://abhinayhoon.github.io/PythonRoadmap/)
+### SignalCheck
 
-## Toolkit
+Compare incoming CSV data against a reference before model inference. The Python CLI flags schema changes, new categories and shifts in input distributions, then writes a JSON report that a CI job can read.
 
-- **Data and tooling** · Python, CSV, JSON, pytest
-- **Web and application development** · HTML, CSS, JavaScript, TypeScript, Next.js, PostgreSQL
-- **Engineering workflow** · Git, GitHub, GitHub Actions
+[Source and example](https://github.com/abhinayhoon/signalcheck#readme)
 
-## Activity
+### DisplaceOS
 
-[GitHub contribution calendar](https://github.com/abhinayhoon#js-contribution-activity) · [Engineering log](ACTIVITY_SYSTEM.md) · [Public repositories](https://github.com/abhinayhoon?tab=repositories)
+Team-built disaster-relief coordination prototype. A camp request moves through stock allocation, dispatch and delivery, with a local queue for field updates during connection loss.
 
-I’m interested in contributing tests, documentation, and issue triage to Python tools and AI/ML learning projects. I aim to leave each project with a clear way to reproduce the result and enough context for the next contributor to pick it up.
+[Source and architecture](https://github.com/abhinayhoon/DisplaceOS-GheeKhatam#readme)
 
-## Connect
+### Radiohai
 
-[Portfolio](https://abhinayhai.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhinayhai/) · [Email](mailto:maiabhinayhoon@gmail.com)
+An independent web radio with three presets for the salon, the truck and the ghazal hour. Turning the dial changes the station, its scene and the playlist.
+
+[Tune in](https://radiohai.abhinayps.me/) · [Source](https://github.com/abhinayhoon/radiohai)
+
+## Elsewhere
+
+[Python Roadmap lessons](https://abhinayhoon.github.io/PythonRoadmap/) · [Engineering notes](./ACTIVITY_SYSTEM.md) · [Profile checks](https://github.com/abhinayhoon/abhinayhoon/actions/workflows/docs-check.yml)
+
+I’m open to internships and collaborations in applied AI, developer tooling and human-computer interaction. [Reach me on LinkedIn](https://www.linkedin.com/in/abhinayhai/).

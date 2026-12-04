@@ -11,15 +11,28 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: profile-checks-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  verify:
+  profile:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - name: Verify activity-system files
-        run: |
-          test -f README.md
-          test -f ACTIVITY_SYSTEM.md
-          test -f templates/progress-entry.md
-          test -f learning-log/2026/README.md
-          grep -q 'Automation boundary' ACTIVITY_SYSTEM.md
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Validate profile links and assets
+        run: python3 scripts/check_profile.py
+      - name: Check public demos and report repository activity
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/check_profile.py --online
+      - name: Keep the public activity SVG
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: public-project-activity
+          path: build/profile-activity.svg
+          if-no-files-found: ignore
+          retention-days: 14

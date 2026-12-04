@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" aria-labelledby="title description">
+  <title id="title">APS LABS interaction diagram</title>
+  <desc id="description">An illustrated trajectory from a physical hand movement through tracking landmarks to a file on a second device.</desc>
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#9a9e8a" opacity=".65"/>
+    </pattern>
+    <marker id="end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="m1 1 7 4-7 4" fill="none" stroke="#576b1b" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="280" rx="6" fill="#f0efe5" stroke="#9a9e8a"/>
+  <path d="M28 54H932M28 229H932" stroke="#9a9e8a"/>
+  <rect x="291" y="67" width="612" height="150" fill="url(#grid)"/>
+  <path d="M308 194C380 194 400 157 466 153S530 184 583 167 639 114 692 119 749 150 803 120" fill="none" stroke="#576b1b" stroke-width="3.5" marker-end="url(#end)"/>
+  <path d="M310 194C368 194 409 215 468 184S534 125 583 167 644 188 692 119" fill="none" stroke="#9a9e8a" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M466 153V83m117 84v41m109-89V83" fill="none" stroke="#9a9e8a" stroke-width="1.2"/>
+  <g fill="#f0efe5" stroke="#576b1b" stroke-width="2.5">
+    <circle cx="310" cy="194" r="7"/><circle cx="466" cy="153" r="6"/><circle cx="583" cy="167" r="6"/><circle cx="692" cy="119" r="6"/>
+  </g>
+  <g fill="#576b1b">
+    <circle cx="310" cy="194" r="2.5"/><circle cx="466" cy="153" r="2.2"/><circle cx="583" cy="167" r="2.2"/><circle cx="692" cy="119" r="2.2"/>
+  </g>
+  <rect x="815" y="78" width="76" height="93" rx="10" fill="#e0e2d5" stroke="#252720" stroke-width="2"/>
+  <path d="M836 104h24l10 10v32h-34zm24 0v10h10m-26 10h18m-18 10h18" fill="none" stroke="#576b1b" stroke-width="2" stroke-linejoin="round"/>
+  <g font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="21" letter-spacing="1.2" fill="#494d41">
+    <text x="29" y="36">APS LABS</text><text x="932" y="36" text-anchor="end">INTERACTION STUDY / 01</text>
+    <text x="29" y="256">BREACH / TRANSFER</text>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" letter-spacing="-2.7" fill="#252720">
+    <text x="29" y="114">A file</text><text x="29" y="164">in motion.</text>
+  </g>
+</svg>

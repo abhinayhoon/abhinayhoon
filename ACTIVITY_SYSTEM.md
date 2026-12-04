@@ -25,20 +25,10 @@ Examples of meaningful daily work: add a test case, fix an accessibility issue, 
 - Update the scorecard below from evidence, not estimates.
 - Write a short retrospective: what shipped, what you learned, and what is next.
 
-## Quality scorecard
+## Review public project activity
 
-Update these manually once per month with links to the underlying work.
-
-| Metric | Current evidence | Next review |
-| --- | --- | --- |
-| Actively maintained repositories | Add repository links | 2026-10 |
-| Releases | Add release links | 2026-10 |
-| Issues / pull requests | Add GitHub links | 2026-10 |
-| Documentation improvements | Add commit or PR links | 2026-10 |
-| Tests added | Add commit or PR links | 2026-10 |
-| Technologies practised | Add project or note links | 2026-10 |
-| Open-source contributions | Add merged PR links | 2026-10 |
+Open the [Documentation checks workflow](https://github.com/abhinayhoon/abhinayhoon/actions/workflows/docs-check.yml) and view the latest run summary for live link checks and public repository push dates. The run also includes an SVG export of those dates. GitHub's [contribution graph](https://github.com/abhinayhoon#js-contribution-activity) already records eligible activity.
 
 ## Automation boundary
 
-Automation may validate documentation and project health, but it must not create placeholder progress entries, fake learning summaries, or empty commits. The scheduled workflow in `.github/workflows/docs-check.yml` checks that this system remains structurally usable; it never writes to the repository.
+The workflow runs on pushes to main, pull requests, a weekly schedule and manual dispatch. It validates local README references and SVG files on every run. Trusted runs also check APS LABS links and query GitHub's public API. A failed live check is visible in the run summary. An unavailable API result appears as unavailable. The workflow uses read-only repository permissions and never writes commits.
